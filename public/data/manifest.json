@@ -1,0 +1,1166 @@
+{
+  "generatedAt": "2026-04-10T04:30:44.602Z",
+  "cameras": {
+    "Camera1": [
+      {
+        "id": "Camera1__0000",
+        "camera": "Camera1",
+        "imagePath": "datasets/Camera1/Data/Images/Normal/0000.JPG",
+        "displayPath": "optimized/Camera1/display/0000.jpg",
+        "thumbPath": "optimized/Camera1/thumbs/0000.jpg",
+        "rawLabel": "normal",
+        "status": "normal",
+        "displayLabel": "정상",
+        "maskPath": null,
+        "width": 1424,
+        "height": 1424,
+        "boxes": []
+      },
+      {
+        "id": "Camera1__0001",
+        "camera": "Camera1",
+        "imagePath": "datasets/Camera1/Data/Images/Normal/0001.JPG",
+        "displayPath": "optimized/Camera1/display/0001.jpg",
+        "thumbPath": "optimized/Camera1/thumbs/0001.jpg",
+        "rawLabel": "normal",
+        "status": "normal",
+        "displayLabel": "정상",
+        "maskPath": null,
+        "width": 1424,
+        "height": 1424,
+        "boxes": []
+      },
+      {
+        "id": "Camera1__0002",
+        "camera": "Camera1",
+        "imagePath": "datasets/Camera1/Data/Images/Normal/0002.JPG",
+        "displayPath": "optimized/Camera1/display/0002.jpg",
+        "thumbPath": "optimized/Camera1/thumbs/0002.jpg",
+        "rawLabel": "normal",
+        "status": "normal",
+        "displayLabel": "정상",
+        "maskPath": null,
+        "width": 1424,
+        "height": 1424,
+        "boxes": []
+      },
+      {
+        "id": "Camera1__0003",
+        "camera": "Camera1",
+        "imagePath": "datasets/Camera1/Data/Images/Normal/0003.JPG",
+        "displayPath": "optimized/Camera1/display/0003.jpg",
+        "thumbPath": "optimized/Camera1/thumbs/0003.jpg",
+        "rawLabel": "normal",
+        "status": "normal",
+        "displayLabel": "정상",
+        "maskPath": null,
+        "width": 1424,
+        "height": 1424,
+        "boxes": []
+      },
+      {
+        "id": "Camera1__0004",
+        "camera": "Camera1",
+        "imagePath": "datasets/Camera1/Data/Images/Normal/0004.JPG",
+        "displayPath": "optimized/Camera1/display/0004.jpg",
+        "thumbPath": "optimized/Camera1/thumbs/0004.jpg",
+        "rawLabel": "normal",
+        "status": "normal",
+        "displayLabel": "정상",
+        "maskPath": null,
+        "width": 1424,
+        "height": 1424,
+        "boxes": []
+      },
+      {
+        "id": "Camera1__0005",
+        "camera": "Camera1",
+        "imagePath": "datasets/Camera1/Data/Images/Normal/0005.JPG",
+        "displayPath": "optimized/Camera1/display/0005.jpg",
+        "thumbPath": "optimized/Camera1/thumbs/0005.jpg",
+        "rawLabel": "normal",
+        "status": "normal",
+        "displayLabel": "정상",
+        "maskPath": null,
+        "width": 1424,
+        "height": 1424,
+        "boxes": []
+      },
+      {
+        "id": "Camera1__0006",
+        "camera": "Camera1",
+        "imagePath": "datasets/Camera1/Data/Images/Normal/0006.JPG",
+        "displayPath": "optimized/Camera1/display/0006.jpg",
+        "thumbPath": "optimized/Camera1/thumbs/0006.jpg",
+        "rawLabel": "normal",
+        "status": "normal",
+        "displayLabel": "정상",
+        "maskPath": null,
+        "width": 1424,
+        "height": 1424,
+        "boxes": []
+      },
+      {
+        "id": "Camera1__0007",
+        "camera": "Camera1",
+        "imagePath": "datasets/Camera1/Data/Images/Normal/0007.JPG",
+        "displayPath": "optimized/Camera1/display/0007.jpg",
+        "thumbPath": "optimized/Camera1/thumbs/0007.jpg",
+        "rawLabel": "normal",
+        "status": "normal",
+        "displayLabel": "정상",
+        "maskPath": null,
+        "width": 1424,
+        "height": 1424,
+        "boxes": []
+      },
+      {
+        "id": "Camera1__0008",
+        "camera": "Camera1",
+        "imagePath": "datasets/Camera1/Data/Images/Normal/0008.JPG",
+        "displayPath": "optimized/Camera1/display/0008.jpg",
+        "thumbPath": "optimized/Camera1/thumbs/0008.jpg",
+        "rawLabel": "normal",
+        "status": "normal",
+        "displayLabel": "정상",
+        "maskPath": null,
+        "width": 1424,
+        "height": 1424,
+        "boxes": []
+      },
+      {
+        "id": "Camera1__0009",
+        "camera": "Camera1",
+        "imagePath": "datasets/Camera1/Data/Images/Normal/0009.JPG",
+        "displayPath": "optimized/Camera1/display/0009.jpg",
+        "thumbPath": "optimized/Camera1/thumbs/0009.jpg",
+        "rawLabel": "normal",
+        "status": "normal",
+        "displayLabel": "정상",
+        "maskPath": null,
+        "width": 1424,
+        "height": 1424,
+        "boxes": []
+      },
+      {
+        "id": "Camera1__0010",
+        "camera": "Camera1",
+        "imagePath": "datasets/Camera1/Data/Images/Normal/0010.JPG",
+        "displayPath": "optimized/Camera1/display/0010.jpg",
+        "thumbPath": "optimized/Camera1/thumbs/0010.jpg",
+        "rawLabel": "normal",
+        "status": "normal",
+        "displayLabel": "정상",
+        "maskPath": null,
+        "width": 1424,
+        "height": 1424,
+        "boxes": []
+      },
+      {
+        "id": "Camera1__000",
+        "camera": "Camera1",
+        "imagePath": "datasets/Camera1/Data/Images/Anomaly/000.JPG",
+        "displayPath": "optimized/Camera1/display/000.jpg",
+        "thumbPath": "optimized/Camera1/thumbs/000.jpg",
+        "rawLabel": "incomplete welding",
+        "status": "anomaly",
+        "displayLabel": "용접 불량",
+        "maskPath": "datasets/Camera1/Data/Masks/Anomaly/000.png",
+        "width": 1424,
+        "height": 1424,
+        "boxes": [
+          {
+            "x": 955,
+            "y": 942,
+            "width": 92,
+            "height": 43
+          }
+        ]
+      },
+      {
+        "id": "Camera1__001",
+        "camera": "Camera1",
+        "imagePath": "datasets/Camera1/Data/Images/Anomaly/001.JPG",
+        "displayPath": "optimized/Camera1/display/001.jpg",
+        "thumbPath": "optimized/Camera1/thumbs/001.jpg",
+        "rawLabel": "incomplete welding",
+        "status": "anomaly",
+        "displayLabel": "용접 불량",
+        "maskPath": "datasets/Camera1/Data/Masks/Anomaly/001.png",
+        "width": 1424,
+        "height": 1424,
+        "boxes": [
+          {
+            "x": 872,
+            "y": 928,
+            "width": 89,
+            "height": 38
+          }
+        ]
+      },
+      {
+        "id": "Camera1__002",
+        "camera": "Camera1",
+        "imagePath": "datasets/Camera1/Data/Images/Anomaly/002.JPG",
+        "displayPath": "optimized/Camera1/display/002.jpg",
+        "thumbPath": "optimized/Camera1/thumbs/002.jpg",
+        "rawLabel": "incomplete welding",
+        "status": "anomaly",
+        "displayLabel": "용접 불량",
+        "maskPath": "datasets/Camera1/Data/Masks/Anomaly/002.png",
+        "width": 1424,
+        "height": 1424,
+        "boxes": [
+          {
+            "x": 590,
+            "y": 940,
+            "width": 89,
+            "height": 33
+          }
+        ]
+      },
+      {
+        "id": "Camera1__003",
+        "camera": "Camera1",
+        "imagePath": "datasets/Camera1/Data/Images/Anomaly/003.JPG",
+        "displayPath": "optimized/Camera1/display/003.jpg",
+        "thumbPath": "optimized/Camera1/thumbs/003.jpg",
+        "rawLabel": "incomplete welding",
+        "status": "anomaly",
+        "displayLabel": "용접 불량",
+        "maskPath": "datasets/Camera1/Data/Masks/Anomaly/003.png",
+        "width": 1424,
+        "height": 1424,
+        "boxes": [
+          {
+            "x": 590,
+            "y": 940,
+            "width": 89,
+            "height": 33
+          }
+        ]
+      },
+      {
+        "id": "Camera1__004",
+        "camera": "Camera1",
+        "imagePath": "datasets/Camera1/Data/Images/Anomaly/004.JPG",
+        "displayPath": "optimized/Camera1/display/004.jpg",
+        "thumbPath": "optimized/Camera1/thumbs/004.jpg",
+        "rawLabel": "incomplete welding",
+        "status": "anomaly",
+        "displayLabel": "용접 불량",
+        "maskPath": "datasets/Camera1/Data/Masks/Anomaly/004.png",
+        "width": 1424,
+        "height": 1424,
+        "boxes": [
+          {
+            "x": 590,
+            "y": 940,
+            "width": 89,
+            "height": 33
+          }
+        ]
+      },
+      {
+        "id": "Camera1__005",
+        "camera": "Camera1",
+        "imagePath": "datasets/Camera1/Data/Images/Anomaly/005.JPG",
+        "displayPath": "optimized/Camera1/display/005.jpg",
+        "thumbPath": "optimized/Camera1/thumbs/005.jpg",
+        "rawLabel": "incomplete welding",
+        "status": "anomaly",
+        "displayLabel": "용접 불량",
+        "maskPath": "datasets/Camera1/Data/Masks/Anomaly/005.png",
+        "width": 1424,
+        "height": 1424,
+        "boxes": [
+          {
+            "x": 1150,
+            "y": 922,
+            "width": 82,
+            "height": 41
+          }
+        ]
+      },
+      {
+        "id": "Camera1__006",
+        "camera": "Camera1",
+        "imagePath": "datasets/Camera1/Data/Images/Anomaly/006.JPG",
+        "displayPath": "optimized/Camera1/display/006.jpg",
+        "thumbPath": "optimized/Camera1/thumbs/006.jpg",
+        "rawLabel": "incomplete welding",
+        "status": "anomaly",
+        "displayLabel": "용접 불량",
+        "maskPath": "datasets/Camera1/Data/Masks/Anomaly/006.png",
+        "width": 1424,
+        "height": 1424,
+        "boxes": [
+          {
+            "x": 875,
+            "y": 944,
+            "width": 91,
+            "height": 46
+          }
+        ]
+      },
+      {
+        "id": "Camera1__007",
+        "camera": "Camera1",
+        "imagePath": "datasets/Camera1/Data/Images/Anomaly/007.JPG",
+        "displayPath": "optimized/Camera1/display/007.jpg",
+        "thumbPath": "optimized/Camera1/thumbs/007.jpg",
+        "rawLabel": "incomplete welding",
+        "status": "anomaly",
+        "displayLabel": "용접 불량",
+        "maskPath": "datasets/Camera1/Data/Masks/Anomaly/007.png",
+        "width": 1424,
+        "height": 1424,
+        "boxes": [
+          {
+            "x": 875,
+            "y": 944,
+            "width": 91,
+            "height": 46
+          }
+        ]
+      },
+      {
+        "id": "Camera1__008",
+        "camera": "Camera1",
+        "imagePath": "datasets/Camera1/Data/Images/Anomaly/008.JPG",
+        "displayPath": "optimized/Camera1/display/008.jpg",
+        "thumbPath": "optimized/Camera1/thumbs/008.jpg",
+        "rawLabel": "incomplete welding",
+        "status": "anomaly",
+        "displayLabel": "용접 불량",
+        "maskPath": "datasets/Camera1/Data/Masks/Anomaly/008.png",
+        "width": 1424,
+        "height": 1424,
+        "boxes": [
+          {
+            "x": 875,
+            "y": 944,
+            "width": 91,
+            "height": 46
+          }
+        ]
+      },
+      {
+        "id": "Camera1__009",
+        "camera": "Camera1",
+        "imagePath": "datasets/Camera1/Data/Images/Anomaly/009.JPG",
+        "displayPath": "optimized/Camera1/display/009.jpg",
+        "thumbPath": "optimized/Camera1/thumbs/009.jpg",
+        "rawLabel": "incomplete welding",
+        "status": "anomaly",
+        "displayLabel": "용접 불량",
+        "maskPath": "datasets/Camera1/Data/Masks/Anomaly/009.png",
+        "width": 1424,
+        "height": 1424,
+        "boxes": [
+          {
+            "x": 875,
+            "y": 944,
+            "width": 91,
+            "height": 46
+          }
+        ]
+      },
+      {
+        "id": "Camera1__010",
+        "camera": "Camera1",
+        "imagePath": "datasets/Camera1/Data/Images/Anomaly/010.JPG",
+        "displayPath": "optimized/Camera1/display/010.jpg",
+        "thumbPath": "optimized/Camera1/thumbs/010.jpg",
+        "rawLabel": "incomplete welding",
+        "status": "anomaly",
+        "displayLabel": "용접 불량",
+        "maskPath": "datasets/Camera1/Data/Masks/Anomaly/010.png",
+        "width": 1424,
+        "height": 1424,
+        "boxes": [
+          {
+            "x": 398,
+            "y": 932,
+            "width": 90,
+            "height": 36
+          }
+        ]
+      }
+    ],
+    "Camera2": [
+      {
+        "id": "Camera2__0000",
+        "camera": "Camera2",
+        "imagePath": "datasets/Camera2/Data/Images/Normal/0000.JPG",
+        "displayPath": "optimized/Camera2/display/0000.jpg",
+        "thumbPath": "optimized/Camera2/thumbs/0000.jpg",
+        "rawLabel": "normal",
+        "status": "normal",
+        "displayLabel": "정상",
+        "maskPath": null,
+        "width": 1424,
+        "height": 1424,
+        "boxes": []
+      },
+      {
+        "id": "Camera2__0001",
+        "camera": "Camera2",
+        "imagePath": "datasets/Camera2/Data/Images/Normal/0001.JPG",
+        "displayPath": "optimized/Camera2/display/0001.jpg",
+        "thumbPath": "optimized/Camera2/thumbs/0001.jpg",
+        "rawLabel": "normal",
+        "status": "normal",
+        "displayLabel": "정상",
+        "maskPath": null,
+        "width": 1424,
+        "height": 1424,
+        "boxes": []
+      },
+      {
+        "id": "Camera2__0002",
+        "camera": "Camera2",
+        "imagePath": "datasets/Camera2/Data/Images/Normal/0002.JPG",
+        "displayPath": "optimized/Camera2/display/0002.jpg",
+        "thumbPath": "optimized/Camera2/thumbs/0002.jpg",
+        "rawLabel": "normal",
+        "status": "normal",
+        "displayLabel": "정상",
+        "maskPath": null,
+        "width": 1424,
+        "height": 1424,
+        "boxes": []
+      },
+      {
+        "id": "Camera2__0003",
+        "camera": "Camera2",
+        "imagePath": "datasets/Camera2/Data/Images/Normal/0003.JPG",
+        "displayPath": "optimized/Camera2/display/0003.jpg",
+        "thumbPath": "optimized/Camera2/thumbs/0003.jpg",
+        "rawLabel": "normal",
+        "status": "normal",
+        "displayLabel": "정상",
+        "maskPath": null,
+        "width": 1424,
+        "height": 1424,
+        "boxes": []
+      },
+      {
+        "id": "Camera2__0004",
+        "camera": "Camera2",
+        "imagePath": "datasets/Camera2/Data/Images/Normal/0004.JPG",
+        "displayPath": "optimized/Camera2/display/0004.jpg",
+        "thumbPath": "optimized/Camera2/thumbs/0004.jpg",
+        "rawLabel": "normal",
+        "status": "normal",
+        "displayLabel": "정상",
+        "maskPath": null,
+        "width": 1424,
+        "height": 1424,
+        "boxes": []
+      },
+      {
+        "id": "Camera2__0005",
+        "camera": "Camera2",
+        "imagePath": "datasets/Camera2/Data/Images/Normal/0005.JPG",
+        "displayPath": "optimized/Camera2/display/0005.jpg",
+        "thumbPath": "optimized/Camera2/thumbs/0005.jpg",
+        "rawLabel": "normal",
+        "status": "normal",
+        "displayLabel": "정상",
+        "maskPath": null,
+        "width": 1424,
+        "height": 1424,
+        "boxes": []
+      },
+      {
+        "id": "Camera2__0006",
+        "camera": "Camera2",
+        "imagePath": "datasets/Camera2/Data/Images/Normal/0006.JPG",
+        "displayPath": "optimized/Camera2/display/0006.jpg",
+        "thumbPath": "optimized/Camera2/thumbs/0006.jpg",
+        "rawLabel": "normal",
+        "status": "normal",
+        "displayLabel": "정상",
+        "maskPath": null,
+        "width": 1424,
+        "height": 1424,
+        "boxes": []
+      },
+      {
+        "id": "Camera2__0007",
+        "camera": "Camera2",
+        "imagePath": "datasets/Camera2/Data/Images/Normal/0007.JPG",
+        "displayPath": "optimized/Camera2/display/0007.jpg",
+        "thumbPath": "optimized/Camera2/thumbs/0007.jpg",
+        "rawLabel": "normal",
+        "status": "normal",
+        "displayLabel": "정상",
+        "maskPath": null,
+        "width": 1424,
+        "height": 1424,
+        "boxes": []
+      },
+      {
+        "id": "Camera2__0008",
+        "camera": "Camera2",
+        "imagePath": "datasets/Camera2/Data/Images/Normal/0008.JPG",
+        "displayPath": "optimized/Camera2/display/0008.jpg",
+        "thumbPath": "optimized/Camera2/thumbs/0008.jpg",
+        "rawLabel": "normal",
+        "status": "normal",
+        "displayLabel": "정상",
+        "maskPath": null,
+        "width": 1424,
+        "height": 1424,
+        "boxes": []
+      },
+      {
+        "id": "Camera2__0009",
+        "camera": "Camera2",
+        "imagePath": "datasets/Camera2/Data/Images/Normal/0009.JPG",
+        "displayPath": "optimized/Camera2/display/0009.jpg",
+        "thumbPath": "optimized/Camera2/thumbs/0009.jpg",
+        "rawLabel": "normal",
+        "status": "normal",
+        "displayLabel": "정상",
+        "maskPath": null,
+        "width": 1424,
+        "height": 1424,
+        "boxes": []
+      },
+      {
+        "id": "Camera2__0010",
+        "camera": "Camera2",
+        "imagePath": "datasets/Camera2/Data/Images/Normal/0010.JPG",
+        "displayPath": "optimized/Camera2/display/0010.jpg",
+        "thumbPath": "optimized/Camera2/thumbs/0010.jpg",
+        "rawLabel": "normal",
+        "status": "normal",
+        "displayLabel": "정상",
+        "maskPath": null,
+        "width": 1424,
+        "height": 1424,
+        "boxes": []
+      },
+      {
+        "id": "Camera2__000",
+        "camera": "Camera2",
+        "imagePath": "datasets/Camera2/Data/Images/Anomaly/000.JPG",
+        "displayPath": "optimized/Camera2/display/000.jpg",
+        "thumbPath": "optimized/Camera2/thumbs/000.jpg",
+        "rawLabel": "incomplete welding",
+        "status": "anomaly",
+        "displayLabel": "용접 불량",
+        "maskPath": "datasets/Camera2/Data/Masks/Anomaly/000.png",
+        "width": 1424,
+        "height": 1424,
+        "boxes": [
+          {
+            "x": 845,
+            "y": 639,
+            "width": 89,
+            "height": 29
+          }
+        ]
+      },
+      {
+        "id": "Camera2__001",
+        "camera": "Camera2",
+        "imagePath": "datasets/Camera2/Data/Images/Anomaly/001.JPG",
+        "displayPath": "optimized/Camera2/display/001.jpg",
+        "thumbPath": "optimized/Camera2/thumbs/001.jpg",
+        "rawLabel": "incomplete welding",
+        "status": "anomaly",
+        "displayLabel": "용접 불량",
+        "maskPath": "datasets/Camera2/Data/Masks/Anomaly/001.png",
+        "width": 1424,
+        "height": 1424,
+        "boxes": [
+          {
+            "x": 845,
+            "y": 639,
+            "width": 89,
+            "height": 29
+          }
+        ]
+      },
+      {
+        "id": "Camera2__002",
+        "camera": "Camera2",
+        "imagePath": "datasets/Camera2/Data/Images/Anomaly/002.JPG",
+        "displayPath": "optimized/Camera2/display/002.jpg",
+        "thumbPath": "optimized/Camera2/thumbs/002.jpg",
+        "rawLabel": "incomplete welding",
+        "status": "anomaly",
+        "displayLabel": "용접 불량",
+        "maskPath": "datasets/Camera2/Data/Masks/Anomaly/002.png",
+        "width": 1424,
+        "height": 1424,
+        "boxes": [
+          {
+            "x": 845,
+            "y": 639,
+            "width": 89,
+            "height": 29
+          }
+        ]
+      },
+      {
+        "id": "Camera2__003",
+        "camera": "Camera2",
+        "imagePath": "datasets/Camera2/Data/Images/Anomaly/003.JPG",
+        "displayPath": "optimized/Camera2/display/003.jpg",
+        "thumbPath": "optimized/Camera2/thumbs/003.jpg",
+        "rawLabel": "incomplete welding",
+        "status": "anomaly",
+        "displayLabel": "용접 불량",
+        "maskPath": "datasets/Camera2/Data/Masks/Anomaly/003.png",
+        "width": 1424,
+        "height": 1424,
+        "boxes": [
+          {
+            "x": 845,
+            "y": 639,
+            "width": 89,
+            "height": 29
+          }
+        ]
+      },
+      {
+        "id": "Camera2__004",
+        "camera": "Camera2",
+        "imagePath": "datasets/Camera2/Data/Images/Anomaly/004.JPG",
+        "displayPath": "optimized/Camera2/display/004.jpg",
+        "thumbPath": "optimized/Camera2/thumbs/004.jpg",
+        "rawLabel": "incomplete welding",
+        "status": "anomaly",
+        "displayLabel": "용접 불량",
+        "maskPath": "datasets/Camera2/Data/Masks/Anomaly/004.png",
+        "width": 1424,
+        "height": 1424,
+        "boxes": [
+          {
+            "x": 659,
+            "y": 639,
+            "width": 85,
+            "height": 25
+          }
+        ]
+      },
+      {
+        "id": "Camera2__005",
+        "camera": "Camera2",
+        "imagePath": "datasets/Camera2/Data/Images/Anomaly/005.JPG",
+        "displayPath": "optimized/Camera2/display/005.jpg",
+        "thumbPath": "optimized/Camera2/thumbs/005.jpg",
+        "rawLabel": "incomplete welding",
+        "status": "anomaly",
+        "displayLabel": "용접 불량",
+        "maskPath": "datasets/Camera2/Data/Masks/Anomaly/005.png",
+        "width": 1424,
+        "height": 1424,
+        "boxes": [
+          {
+            "x": 659,
+            "y": 639,
+            "width": 85,
+            "height": 25
+          }
+        ]
+      },
+      {
+        "id": "Camera2__006",
+        "camera": "Camera2",
+        "imagePath": "datasets/Camera2/Data/Images/Anomaly/006.JPG",
+        "displayPath": "optimized/Camera2/display/006.jpg",
+        "thumbPath": "optimized/Camera2/thumbs/006.jpg",
+        "rawLabel": "incomplete welding",
+        "status": "anomaly",
+        "displayLabel": "용접 불량",
+        "maskPath": "datasets/Camera2/Data/Masks/Anomaly/006.png",
+        "width": 1424,
+        "height": 1424,
+        "boxes": [
+          {
+            "x": 659,
+            "y": 639,
+            "width": 85,
+            "height": 25
+          }
+        ]
+      },
+      {
+        "id": "Camera2__007",
+        "camera": "Camera2",
+        "imagePath": "datasets/Camera2/Data/Images/Anomaly/007.JPG",
+        "displayPath": "optimized/Camera2/display/007.jpg",
+        "thumbPath": "optimized/Camera2/thumbs/007.jpg",
+        "rawLabel": "incomplete welding",
+        "status": "anomaly",
+        "displayLabel": "용접 불량",
+        "maskPath": "datasets/Camera2/Data/Masks/Anomaly/007.png",
+        "width": 1424,
+        "height": 1424,
+        "boxes": [
+          {
+            "x": 659,
+            "y": 639,
+            "width": 85,
+            "height": 25
+          }
+        ]
+      },
+      {
+        "id": "Camera2__008",
+        "camera": "Camera2",
+        "imagePath": "datasets/Camera2/Data/Images/Anomaly/008.JPG",
+        "displayPath": "optimized/Camera2/display/008.jpg",
+        "thumbPath": "optimized/Camera2/thumbs/008.jpg",
+        "rawLabel": "incomplete welding",
+        "status": "anomaly",
+        "displayLabel": "용접 불량",
+        "maskPath": "datasets/Camera2/Data/Masks/Anomaly/008.png",
+        "width": 1424,
+        "height": 1424,
+        "boxes": [
+          {
+            "x": 943,
+            "y": 627,
+            "width": 84,
+            "height": 29
+          }
+        ]
+      },
+      {
+        "id": "Camera2__009",
+        "camera": "Camera2",
+        "imagePath": "datasets/Camera2/Data/Images/Anomaly/009.JPG",
+        "displayPath": "optimized/Camera2/display/009.jpg",
+        "thumbPath": "optimized/Camera2/thumbs/009.jpg",
+        "rawLabel": "incomplete welding",
+        "status": "anomaly",
+        "displayLabel": "용접 불량",
+        "maskPath": "datasets/Camera2/Data/Masks/Anomaly/009.png",
+        "width": 1424,
+        "height": 1424,
+        "boxes": [
+          {
+            "x": 943,
+            "y": 627,
+            "width": 84,
+            "height": 29
+          }
+        ]
+      },
+      {
+        "id": "Camera2__010",
+        "camera": "Camera2",
+        "imagePath": "datasets/Camera2/Data/Images/Anomaly/010.JPG",
+        "displayPath": "optimized/Camera2/display/010.jpg",
+        "thumbPath": "optimized/Camera2/thumbs/010.jpg",
+        "rawLabel": "incomplete welding",
+        "status": "anomaly",
+        "displayLabel": "용접 불량",
+        "maskPath": "datasets/Camera2/Data/Masks/Anomaly/010.png",
+        "width": 1424,
+        "height": 1424,
+        "boxes": [
+          {
+            "x": 943,
+            "y": 627,
+            "width": 84,
+            "height": 29
+          }
+        ]
+      }
+    ],
+    "Camera3": [
+      {
+        "id": "Camera3__0000",
+        "camera": "Camera3",
+        "imagePath": "datasets/Camera3/Data/Images/Normal/0000.JPG",
+        "displayPath": "optimized/Camera3/display/0000.jpg",
+        "thumbPath": "optimized/Camera3/thumbs/0000.jpg",
+        "rawLabel": "normal",
+        "status": "normal",
+        "displayLabel": "정상",
+        "maskPath": null,
+        "width": 1224,
+        "height": 1024,
+        "boxes": []
+      },
+      {
+        "id": "Camera3__0001",
+        "camera": "Camera3",
+        "imagePath": "datasets/Camera3/Data/Images/Normal/0001.JPG",
+        "displayPath": "optimized/Camera3/display/0001.jpg",
+        "thumbPath": "optimized/Camera3/thumbs/0001.jpg",
+        "rawLabel": "normal",
+        "status": "normal",
+        "displayLabel": "정상",
+        "maskPath": null,
+        "width": 1224,
+        "height": 1024,
+        "boxes": []
+      },
+      {
+        "id": "Camera3__0002",
+        "camera": "Camera3",
+        "imagePath": "datasets/Camera3/Data/Images/Normal/0002.JPG",
+        "displayPath": "optimized/Camera3/display/0002.jpg",
+        "thumbPath": "optimized/Camera3/thumbs/0002.jpg",
+        "rawLabel": "normal",
+        "status": "normal",
+        "displayLabel": "정상",
+        "maskPath": null,
+        "width": 1224,
+        "height": 1024,
+        "boxes": []
+      },
+      {
+        "id": "Camera3__0003",
+        "camera": "Camera3",
+        "imagePath": "datasets/Camera3/Data/Images/Normal/0003.JPG",
+        "displayPath": "optimized/Camera3/display/0003.jpg",
+        "thumbPath": "optimized/Camera3/thumbs/0003.jpg",
+        "rawLabel": "normal",
+        "status": "normal",
+        "displayLabel": "정상",
+        "maskPath": null,
+        "width": 1224,
+        "height": 1024,
+        "boxes": []
+      },
+      {
+        "id": "Camera3__0004",
+        "camera": "Camera3",
+        "imagePath": "datasets/Camera3/Data/Images/Normal/0004.JPG",
+        "displayPath": "optimized/Camera3/display/0004.jpg",
+        "thumbPath": "optimized/Camera3/thumbs/0004.jpg",
+        "rawLabel": "normal",
+        "status": "normal",
+        "displayLabel": "정상",
+        "maskPath": null,
+        "width": 1224,
+        "height": 1024,
+        "boxes": []
+      },
+      {
+        "id": "Camera3__0005",
+        "camera": "Camera3",
+        "imagePath": "datasets/Camera3/Data/Images/Normal/0005.JPG",
+        "displayPath": "optimized/Camera3/display/0005.jpg",
+        "thumbPath": "optimized/Camera3/thumbs/0005.jpg",
+        "rawLabel": "normal",
+        "status": "normal",
+        "displayLabel": "정상",
+        "maskPath": null,
+        "width": 1224,
+        "height": 1024,
+        "boxes": []
+      },
+      {
+        "id": "Camera3__0006",
+        "camera": "Camera3",
+        "imagePath": "datasets/Camera3/Data/Images/Normal/0006.JPG",
+        "displayPath": "optimized/Camera3/display/0006.jpg",
+        "thumbPath": "optimized/Camera3/thumbs/0006.jpg",
+        "rawLabel": "normal",
+        "status": "normal",
+        "displayLabel": "정상",
+        "maskPath": null,
+        "width": 1224,
+        "height": 1024,
+        "boxes": []
+      },
+      {
+        "id": "Camera3__0007",
+        "camera": "Camera3",
+        "imagePath": "datasets/Camera3/Data/Images/Normal/0007.JPG",
+        "displayPath": "optimized/Camera3/display/0007.jpg",
+        "thumbPath": "optimized/Camera3/thumbs/0007.jpg",
+        "rawLabel": "normal",
+        "status": "normal",
+        "displayLabel": "정상",
+        "maskPath": null,
+        "width": 1224,
+        "height": 1024,
+        "boxes": []
+      },
+      {
+        "id": "Camera3__0008",
+        "camera": "Camera3",
+        "imagePath": "datasets/Camera3/Data/Images/Normal/0008.JPG",
+        "displayPath": "optimized/Camera3/display/0008.jpg",
+        "thumbPath": "optimized/Camera3/thumbs/0008.jpg",
+        "rawLabel": "normal",
+        "status": "normal",
+        "displayLabel": "정상",
+        "maskPath": null,
+        "width": 1224,
+        "height": 1024,
+        "boxes": []
+      },
+      {
+        "id": "Camera3__0009",
+        "camera": "Camera3",
+        "imagePath": "datasets/Camera3/Data/Images/Normal/0009.JPG",
+        "displayPath": "optimized/Camera3/display/0009.jpg",
+        "thumbPath": "optimized/Camera3/thumbs/0009.jpg",
+        "rawLabel": "normal",
+        "status": "normal",
+        "displayLabel": "정상",
+        "maskPath": null,
+        "width": 1224,
+        "height": 1024,
+        "boxes": []
+      },
+      {
+        "id": "Camera3__0010",
+        "camera": "Camera3",
+        "imagePath": "datasets/Camera3/Data/Images/Normal/0010.JPG",
+        "displayPath": "optimized/Camera3/display/0010.jpg",
+        "thumbPath": "optimized/Camera3/thumbs/0010.jpg",
+        "rawLabel": "normal",
+        "status": "normal",
+        "displayLabel": "정상",
+        "maskPath": null,
+        "width": 1224,
+        "height": 1024,
+        "boxes": []
+      },
+      {
+        "id": "Camera3__000",
+        "camera": "Camera3",
+        "imagePath": "datasets/Camera3/Data/Images/Anomaly/000.JPG",
+        "displayPath": "optimized/Camera3/display/000.jpg",
+        "thumbPath": "optimized/Camera3/thumbs/000.jpg",
+        "rawLabel": "incomplete welding",
+        "status": "anomaly",
+        "displayLabel": "용접 불량",
+        "maskPath": "datasets/Camera3/Data/Masks/Anomaly/000.png",
+        "width": 1224,
+        "height": 1024,
+        "boxes": [
+          {
+            "x": 539,
+            "y": 513,
+            "width": 75,
+            "height": 31
+          }
+        ]
+      },
+      {
+        "id": "Camera3__001",
+        "camera": "Camera3",
+        "imagePath": "datasets/Camera3/Data/Images/Anomaly/001.JPG",
+        "displayPath": "optimized/Camera3/display/001.jpg",
+        "thumbPath": "optimized/Camera3/thumbs/001.jpg",
+        "rawLabel": "incomplete welding",
+        "status": "anomaly",
+        "displayLabel": "용접 불량",
+        "maskPath": "datasets/Camera3/Data/Masks/Anomaly/001.png",
+        "width": 1224,
+        "height": 1024,
+        "boxes": [
+          {
+            "x": 539,
+            "y": 513,
+            "width": 75,
+            "height": 31
+          }
+        ]
+      },
+      {
+        "id": "Camera3__002",
+        "camera": "Camera3",
+        "imagePath": "datasets/Camera3/Data/Images/Anomaly/002.JPG",
+        "displayPath": "optimized/Camera3/display/002.jpg",
+        "thumbPath": "optimized/Camera3/thumbs/002.jpg",
+        "rawLabel": "incomplete welding",
+        "status": "anomaly",
+        "displayLabel": "용접 불량",
+        "maskPath": "datasets/Camera3/Data/Masks/Anomaly/002.png",
+        "width": 1224,
+        "height": 1024,
+        "boxes": [
+          {
+            "x": 539,
+            "y": 513,
+            "width": 75,
+            "height": 31
+          }
+        ]
+      },
+      {
+        "id": "Camera3__003",
+        "camera": "Camera3",
+        "imagePath": "datasets/Camera3/Data/Images/Anomaly/003.JPG",
+        "displayPath": "optimized/Camera3/display/003.jpg",
+        "thumbPath": "optimized/Camera3/thumbs/003.jpg",
+        "rawLabel": "incomplete welding",
+        "status": "anomaly",
+        "displayLabel": "용접 불량",
+        "maskPath": "datasets/Camera3/Data/Masks/Anomaly/003.png",
+        "width": 1224,
+        "height": 1024,
+        "boxes": [
+          {
+            "x": 539,
+            "y": 513,
+            "width": 75,
+            "height": 31
+          }
+        ]
+      },
+      {
+        "id": "Camera3__004",
+        "camera": "Camera3",
+        "imagePath": "datasets/Camera3/Data/Images/Anomaly/004.JPG",
+        "displayPath": "optimized/Camera3/display/004.jpg",
+        "thumbPath": "optimized/Camera3/thumbs/004.jpg",
+        "rawLabel": "incomplete welding",
+        "status": "anomaly",
+        "displayLabel": "용접 불량",
+        "maskPath": "datasets/Camera3/Data/Masks/Anomaly/004.png",
+        "width": 1224,
+        "height": 1024,
+        "boxes": [
+          {
+            "x": 688,
+            "y": 508,
+            "width": 77,
+            "height": 27
+          }
+        ]
+      },
+      {
+        "id": "Camera3__005",
+        "camera": "Camera3",
+        "imagePath": "datasets/Camera3/Data/Images/Anomaly/005.JPG",
+        "displayPath": "optimized/Camera3/display/005.jpg",
+        "thumbPath": "optimized/Camera3/thumbs/005.jpg",
+        "rawLabel": "incomplete welding",
+        "status": "anomaly",
+        "displayLabel": "용접 불량",
+        "maskPath": "datasets/Camera3/Data/Masks/Anomaly/005.png",
+        "width": 1224,
+        "height": 1024,
+        "boxes": [
+          {
+            "x": 688,
+            "y": 508,
+            "width": 77,
+            "height": 27
+          }
+        ]
+      },
+      {
+        "id": "Camera3__006",
+        "camera": "Camera3",
+        "imagePath": "datasets/Camera3/Data/Images/Anomaly/006.JPG",
+        "displayPath": "optimized/Camera3/display/006.jpg",
+        "thumbPath": "optimized/Camera3/thumbs/006.jpg",
+        "rawLabel": "incomplete welding",
+        "status": "anomaly",
+        "displayLabel": "용접 불량",
+        "maskPath": "datasets/Camera3/Data/Masks/Anomaly/006.png",
+        "width": 1224,
+        "height": 1024,
+        "boxes": [
+          {
+            "x": 688,
+            "y": 508,
+            "width": 77,
+            "height": 27
+          }
+        ]
+      },
+      {
+        "id": "Camera3__007",
+        "camera": "Camera3",
+        "imagePath": "datasets/Camera3/Data/Images/Anomaly/007.JPG",
+        "displayPath": "optimized/Camera3/display/007.jpg",
+        "thumbPath": "optimized/Camera3/thumbs/007.jpg",
+        "rawLabel": "incomplete welding",
+        "status": "anomaly",
+        "displayLabel": "용접 불량",
+        "maskPath": "datasets/Camera3/Data/Masks/Anomaly/007.png",
+        "width": 1224,
+        "height": 1024,
+        "boxes": [
+          {
+            "x": 688,
+            "y": 508,
+            "width": 77,
+            "height": 27
+          }
+        ]
+      },
+      {
+        "id": "Camera3__008",
+        "camera": "Camera3",
+        "imagePath": "datasets/Camera3/Data/Images/Anomaly/008.JPG",
+        "displayPath": "optimized/Camera3/display/008.jpg",
+        "thumbPath": "optimized/Camera3/thumbs/008.jpg",
+        "rawLabel": "incomplete welding",
+        "status": "anomaly",
+        "displayLabel": "용접 불량",
+        "maskPath": "datasets/Camera3/Data/Masks/Anomaly/008.png",
+        "width": 1224,
+        "height": 1024,
+        "boxes": [
+          {
+            "x": 920,
+            "y": 492,
+            "width": 67,
+            "height": 25
+          }
+        ]
+      },
+      {
+        "id": "Camera3__009",
+        "camera": "Camera3",
+        "imagePath": "datasets/Camera3/Data/Images/Anomaly/009.JPG",
+        "displayPath": "optimized/Camera3/display/009.jpg",
+        "thumbPath": "optimized/Camera3/thumbs/009.jpg",
+        "rawLabel": "incomplete welding",
+        "status": "anomaly",
+        "displayLabel": "용접 불량",
+        "maskPath": "datasets/Camera3/Data/Masks/Anomaly/009.png",
+        "width": 1224,
+        "height": 1024,
+        "boxes": [
+          {
+            "x": 920,
+            "y": 492,
+            "width": 67,
+            "height": 25
+          }
+        ]
+      },
+      {
+        "id": "Camera3__010",
+        "camera": "Camera3",
+        "imagePath": "datasets/Camera3/Data/Images/Anomaly/010.JPG",
+        "displayPath": "optimized/Camera3/display/010.jpg",
+        "thumbPath": "optimized/Camera3/thumbs/010.jpg",
+        "rawLabel": "incomplete welding",
+        "status": "anomaly",
+        "displayLabel": "용접 불량",
+        "maskPath": "datasets/Camera3/Data/Masks/Anomaly/010.png",
+        "width": 1224,
+        "height": 1024,
+        "boxes": [
+          {
+            "x": 920,
+            "y": 492,
+            "width": 67,
+            "height": 25
+          }
+        ]
+      }
+    ]
+  }
+}

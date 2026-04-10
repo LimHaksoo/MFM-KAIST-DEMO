@@ -1,0 +1,657 @@
+﻿image,label,mask
+Camera2/Data/Images/Normal/0000.JPG,normal,
+Camera2/Data/Images/Normal/0001.JPG,normal,
+Camera2/Data/Images/Normal/0002.JPG,normal,
+Camera2/Data/Images/Normal/0003.JPG,normal,
+Camera2/Data/Images/Normal/0004.JPG,normal,
+Camera2/Data/Images/Normal/0005.JPG,normal,
+Camera2/Data/Images/Normal/0006.JPG,normal,
+Camera2/Data/Images/Normal/0007.JPG,normal,
+Camera2/Data/Images/Normal/0008.JPG,normal,
+Camera2/Data/Images/Normal/0009.JPG,normal,
+Camera2/Data/Images/Normal/0010.JPG,normal,
+Camera2/Data/Images/Normal/0011.JPG,normal,
+Camera2/Data/Images/Normal/0012.JPG,normal,
+Camera2/Data/Images/Normal/0013.JPG,normal,
+Camera2/Data/Images/Normal/0014.JPG,normal,
+Camera2/Data/Images/Normal/0015.JPG,normal,
+Camera2/Data/Images/Normal/0016.JPG,normal,
+Camera2/Data/Images/Normal/0017.JPG,normal,
+Camera2/Data/Images/Normal/0018.JPG,normal,
+Camera2/Data/Images/Normal/0019.JPG,normal,
+Camera2/Data/Images/Normal/0020.JPG,normal,
+Camera2/Data/Images/Normal/0021.JPG,normal,
+Camera2/Data/Images/Normal/0022.JPG,normal,
+Camera2/Data/Images/Normal/0023.JPG,normal,
+Camera2/Data/Images/Normal/0024.JPG,normal,
+Camera2/Data/Images/Normal/0025.JPG,normal,
+Camera2/Data/Images/Normal/0026.JPG,normal,
+Camera2/Data/Images/Normal/0027.JPG,normal,
+Camera2/Data/Images/Normal/0028.JPG,normal,
+Camera2/Data/Images/Normal/0029.JPG,normal,
+Camera2/Data/Images/Normal/0030.JPG,normal,
+Camera2/Data/Images/Normal/0031.JPG,normal,
+Camera2/Data/Images/Normal/0032.JPG,normal,
+Camera2/Data/Images/Normal/0033.JPG,normal,
+Camera2/Data/Images/Normal/0034.JPG,normal,
+Camera2/Data/Images/Normal/0035.JPG,normal,
+Camera2/Data/Images/Normal/0036.JPG,normal,
+Camera2/Data/Images/Normal/0037.JPG,normal,
+Camera2/Data/Images/Normal/0038.JPG,normal,
+Camera2/Data/Images/Normal/0039.JPG,normal,
+Camera2/Data/Images/Normal/0040.JPG,normal,
+Camera2/Data/Images/Normal/0041.JPG,normal,
+Camera2/Data/Images/Normal/0042.JPG,normal,
+Camera2/Data/Images/Normal/0043.JPG,normal,
+Camera2/Data/Images/Normal/0044.JPG,normal,
+Camera2/Data/Images/Normal/0045.JPG,normal,
+Camera2/Data/Images/Normal/0046.JPG,normal,
+Camera2/Data/Images/Normal/0047.JPG,normal,
+Camera2/Data/Images/Normal/0048.JPG,normal,
+Camera2/Data/Images/Normal/0049.JPG,normal,
+Camera2/Data/Images/Normal/0050.JPG,normal,
+Camera2/Data/Images/Normal/0051.JPG,normal,
+Camera2/Data/Images/Normal/0052.JPG,normal,
+Camera2/Data/Images/Normal/0053.JPG,normal,
+Camera2/Data/Images/Normal/0054.JPG,normal,
+Camera2/Data/Images/Normal/0055.JPG,normal,
+Camera2/Data/Images/Normal/0056.JPG,normal,
+Camera2/Data/Images/Normal/0057.JPG,normal,
+Camera2/Data/Images/Normal/0058.JPG,normal,
+Camera2/Data/Images/Normal/0059.JPG,normal,
+Camera2/Data/Images/Normal/0060.JPG,normal,
+Camera2/Data/Images/Normal/0061.JPG,normal,
+Camera2/Data/Images/Normal/0062.JPG,normal,
+Camera2/Data/Images/Normal/0063.JPG,normal,
+Camera2/Data/Images/Normal/0064.JPG,normal,
+Camera2/Data/Images/Normal/0065.JPG,normal,
+Camera2/Data/Images/Normal/0066.JPG,normal,
+Camera2/Data/Images/Normal/0067.JPG,normal,
+Camera2/Data/Images/Normal/0068.JPG,normal,
+Camera2/Data/Images/Anomaly/000.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/000.png
+Camera2/Data/Images/Anomaly/001.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/001.png
+Camera2/Data/Images/Anomaly/002.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/002.png
+Camera2/Data/Images/Anomaly/003.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/003.png
+Camera2/Data/Images/Anomaly/004.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/004.png
+Camera2/Data/Images/Anomaly/005.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/005.png
+Camera2/Data/Images/Anomaly/006.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/006.png
+Camera2/Data/Images/Anomaly/007.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/007.png
+Camera2/Data/Images/Anomaly/008.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/008.png
+Camera2/Data/Images/Anomaly/009.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/009.png
+Camera2/Data/Images/Anomaly/010.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/010.png
+Camera2/Data/Images/Anomaly/011.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/011.png
+Camera2/Data/Images/Anomaly/012.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/012.png
+Camera2/Data/Images/Anomaly/013.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/013.png
+Camera2/Data/Images/Anomaly/014.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/014.png
+Camera2/Data/Images/Anomaly/015.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/015.png
+Camera2/Data/Images/Anomaly/016.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/016.png
+Camera2/Data/Images/Anomaly/017.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/017.png
+Camera2/Data/Images/Anomaly/018.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/018.png
+Camera2/Data/Images/Anomaly/019.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/019.png
+Camera2/Data/Images/Anomaly/020.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/020.png
+Camera2/Data/Images/Anomaly/021.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/021.png
+Camera2/Data/Images/Anomaly/022.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/022.png
+Camera2/Data/Images/Anomaly/023.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/023.png
+Camera2/Data/Images/Anomaly/024.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/024.png
+Camera2/Data/Images/Anomaly/025.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/025.png
+Camera2/Data/Images/Anomaly/026.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/026.png
+Camera2/Data/Images/Anomaly/027.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/027.png
+Camera2/Data/Images/Anomaly/028.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/028.png
+Camera2/Data/Images/Anomaly/029.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/029.png
+Camera2/Data/Images/Anomaly/030.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/030.png
+Camera2/Data/Images/Anomaly/031.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/031.png
+Camera2/Data/Images/Anomaly/032.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/032.png
+Camera2/Data/Images/Anomaly/033.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/033.png
+Camera2/Data/Images/Anomaly/034.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/034.png
+Camera2/Data/Images/Anomaly/035.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/035.png
+Camera2/Data/Images/Anomaly/036.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/036.png
+Camera2/Data/Images/Anomaly/037.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/037.png
+Camera2/Data/Images/Anomaly/038.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/038.png
+Camera2/Data/Images/Anomaly/039.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/039.png
+Camera2/Data/Images/Anomaly/040.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/040.png
+Camera2/Data/Images/Anomaly/041.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/041.png
+Camera2/Data/Images/Anomaly/042.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/042.png
+Camera2/Data/Images/Anomaly/043.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/043.png
+Camera2/Data/Images/Anomaly/044.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/044.png
+Camera2/Data/Images/Anomaly/045.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/045.png
+Camera2/Data/Images/Anomaly/046.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/046.png
+Camera2/Data/Images/Anomaly/047.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/047.png
+Camera2/Data/Images/Anomaly/048.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/048.png
+Camera2/Data/Images/Anomaly/049.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/049.png
+Camera2/Data/Images/Anomaly/050.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/050.png
+Camera2/Data/Images/Anomaly/051.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/051.png
+Camera2/Data/Images/Anomaly/052.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/052.png
+Camera2/Data/Images/Anomaly/053.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/053.png
+Camera2/Data/Images/Anomaly/054.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/054.png
+Camera2/Data/Images/Anomaly/055.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/055.png
+Camera2/Data/Images/Anomaly/056.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/056.png
+Camera2/Data/Images/Anomaly/057.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/057.png
+Camera2/Data/Images/Anomaly/058.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/058.png
+Camera2/Data/Images/Anomaly/059.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/059.png
+Camera2/Data/Images/Anomaly/060.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/060.png
+Camera2/Data/Images/Anomaly/061.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/061.png
+Camera2/Data/Images/Anomaly/062.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/062.png
+Camera2/Data/Images/Anomaly/063.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/063.png
+Camera2/Data/Images/Anomaly/064.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/064.png
+Camera2/Data/Images/Anomaly/065.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/065.png
+Camera2/Data/Images/Anomaly/066.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/066.png
+Camera2/Data/Images/Anomaly/067.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/067.png
+Camera2/Data/Images/Anomaly/068.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/068.png
+Camera2/Data/Images/Anomaly/069.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/069.png
+Camera2/Data/Images/Anomaly/070.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/070.png
+Camera2/Data/Images/Anomaly/071.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/071.png
+Camera2/Data/Images/Anomaly/072.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/072.png
+Camera2/Data/Images/Anomaly/073.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/073.png
+Camera2/Data/Images/Anomaly/074.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/074.png
+Camera2/Data/Images/Anomaly/075.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/075.png
+Camera2/Data/Images/Anomaly/076.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/076.png
+Camera2/Data/Images/Anomaly/077.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/077.png
+Camera2/Data/Images/Anomaly/078.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/078.png
+Camera2/Data/Images/Anomaly/079.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/079.png
+Camera2/Data/Images/Anomaly/080.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/080.png
+Camera2/Data/Images/Anomaly/081.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/081.png
+Camera2/Data/Images/Anomaly/082.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/082.png
+Camera2/Data/Images/Anomaly/083.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/083.png
+Camera2/Data/Images/Anomaly/084.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/084.png
+Camera2/Data/Images/Anomaly/085.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/085.png
+Camera2/Data/Images/Anomaly/086.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/086.png
+Camera2/Data/Images/Anomaly/087.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/087.png
+Camera2/Data/Images/Anomaly/088.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/088.png
+Camera2/Data/Images/Anomaly/089.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/089.png
+Camera2/Data/Images/Anomaly/090.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/090.png
+Camera2/Data/Images/Anomaly/091.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/091.png
+Camera2/Data/Images/Anomaly/092.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/092.png
+Camera2/Data/Images/Anomaly/093.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/093.png
+Camera2/Data/Images/Anomaly/094.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/094.png
+Camera2/Data/Images/Anomaly/095.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/095.png
+Camera2/Data/Images/Anomaly/096.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/096.png
+Camera2/Data/Images/Anomaly/097.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/097.png
+Camera2/Data/Images/Anomaly/098.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/098.png
+Camera2/Data/Images/Anomaly/099.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/099.png
+Camera2/Data/Images/Anomaly/100.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/100.png
+Camera2/Data/Images/Anomaly/101.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/101.png
+Camera2/Data/Images/Anomaly/102.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/102.png
+Camera2/Data/Images/Anomaly/103.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/103.png
+Camera2/Data/Images/Anomaly/104.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/104.png
+Camera2/Data/Images/Anomaly/105.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/105.png
+Camera2/Data/Images/Anomaly/106.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/106.png
+Camera2/Data/Images/Anomaly/107.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/107.png
+Camera2/Data/Images/Anomaly/108.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/108.png
+Camera2/Data/Images/Anomaly/109.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/109.png
+Camera2/Data/Images/Anomaly/110.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/110.png
+Camera2/Data/Images/Anomaly/111.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/111.png
+Camera2/Data/Images/Anomaly/112.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/112.png
+Camera2/Data/Images/Anomaly/113.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/113.png
+Camera2/Data/Images/Anomaly/114.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/114.png
+Camera2/Data/Images/Anomaly/115.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/115.png
+Camera2/Data/Images/Anomaly/116.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/116.png
+Camera2/Data/Images/Anomaly/117.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/117.png
+Camera2/Data/Images/Anomaly/118.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/118.png
+Camera2/Data/Images/Anomaly/119.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/119.png
+Camera2/Data/Images/Anomaly/120.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/120.png
+Camera2/Data/Images/Anomaly/121.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/121.png
+Camera2/Data/Images/Anomaly/122.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/122.png
+Camera2/Data/Images/Anomaly/123.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/123.png
+Camera2/Data/Images/Anomaly/124.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/124.png
+Camera2/Data/Images/Anomaly/125.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/125.png
+Camera2/Data/Images/Anomaly/126.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/126.png
+Camera2/Data/Images/Anomaly/127.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/127.png
+Camera2/Data/Images/Anomaly/128.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/128.png
+Camera2/Data/Images/Anomaly/129.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/129.png
+Camera2/Data/Images/Anomaly/130.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/130.png
+Camera2/Data/Images/Anomaly/131.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/131.png
+Camera2/Data/Images/Anomaly/132.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/132.png
+Camera2/Data/Images/Anomaly/133.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/133.png
+Camera2/Data/Images/Anomaly/134.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/134.png
+Camera2/Data/Images/Anomaly/135.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/135.png
+Camera2/Data/Images/Anomaly/136.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/136.png
+Camera2/Data/Images/Anomaly/137.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/137.png
+Camera2/Data/Images/Anomaly/138.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/138.png
+Camera2/Data/Images/Anomaly/139.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/139.png
+Camera2/Data/Images/Anomaly/140.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/140.png
+Camera2/Data/Images/Anomaly/141.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/141.png
+Camera2/Data/Images/Anomaly/142.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/142.png
+Camera2/Data/Images/Anomaly/143.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/143.png
+Camera2/Data/Images/Anomaly/144.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/144.png
+Camera2/Data/Images/Anomaly/145.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/145.png
+Camera2/Data/Images/Anomaly/146.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/146.png
+Camera2/Data/Images/Anomaly/147.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/147.png
+Camera2/Data/Images/Anomaly/148.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/148.png
+Camera2/Data/Images/Anomaly/149.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/149.png
+Camera2/Data/Images/Anomaly/150.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/150.png
+Camera2/Data/Images/Anomaly/151.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/151.png
+Camera2/Data/Images/Anomaly/152.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/152.png
+Camera2/Data/Images/Anomaly/153.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/153.png
+Camera2/Data/Images/Anomaly/154.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/154.png
+Camera2/Data/Images/Anomaly/155.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/155.png
+Camera2/Data/Images/Anomaly/156.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/156.png
+Camera2/Data/Images/Anomaly/157.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/157.png
+Camera2/Data/Images/Anomaly/158.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/158.png
+Camera2/Data/Images/Anomaly/159.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/159.png
+Camera2/Data/Images/Anomaly/160.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/160.png
+Camera2/Data/Images/Anomaly/161.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/161.png
+Camera2/Data/Images/Anomaly/162.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/162.png
+Camera2/Data/Images/Anomaly/163.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/163.png
+Camera2/Data/Images/Anomaly/164.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/164.png
+Camera2/Data/Images/Anomaly/165.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/165.png
+Camera2/Data/Images/Anomaly/166.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/166.png
+Camera2/Data/Images/Anomaly/167.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/167.png
+Camera2/Data/Images/Anomaly/168.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/168.png
+Camera2/Data/Images/Anomaly/169.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/169.png
+Camera2/Data/Images/Anomaly/170.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/170.png
+Camera2/Data/Images/Anomaly/171.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/171.png
+Camera2/Data/Images/Anomaly/172.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/172.png
+Camera2/Data/Images/Anomaly/173.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/173.png
+Camera2/Data/Images/Anomaly/174.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/174.png
+Camera2/Data/Images/Anomaly/175.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/175.png
+Camera2/Data/Images/Anomaly/176.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/176.png
+Camera2/Data/Images/Anomaly/177.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/177.png
+Camera2/Data/Images/Anomaly/178.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/178.png
+Camera2/Data/Images/Anomaly/179.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/179.png
+Camera2/Data/Images/Anomaly/180.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/180.png
+Camera2/Data/Images/Anomaly/181.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/181.png
+Camera2/Data/Images/Anomaly/182.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/182.png
+Camera2/Data/Images/Anomaly/183.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/183.png
+Camera2/Data/Images/Anomaly/184.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/184.png
+Camera2/Data/Images/Anomaly/185.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/185.png
+Camera2/Data/Images/Anomaly/186.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/186.png
+Camera2/Data/Images/Anomaly/187.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/187.png
+Camera2/Data/Images/Anomaly/188.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/188.png
+Camera2/Data/Images/Anomaly/189.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/189.png
+Camera2/Data/Images/Normal/0069.JPG,normal,
+Camera2/Data/Images/Normal/0070.JPG,normal,
+Camera2/Data/Images/Normal/0071.JPG,normal,
+Camera2/Data/Images/Normal/0072.JPG,normal,
+Camera2/Data/Images/Normal/0073.JPG,normal,
+Camera2/Data/Images/Normal/0074.JPG,normal,
+Camera2/Data/Images/Normal/0075.JPG,normal,
+Camera2/Data/Images/Normal/0076.JPG,normal,
+Camera2/Data/Images/Normal/0077.JPG,normal,
+Camera2/Data/Images/Normal/0078.JPG,normal,
+Camera2/Data/Images/Normal/0079.JPG,normal,
+Camera2/Data/Images/Normal/0080.JPG,normal,
+Camera2/Data/Images/Normal/0081.JPG,normal,
+Camera2/Data/Images/Normal/0082.JPG,normal,
+Camera2/Data/Images/Normal/0083.JPG,normal,
+Camera2/Data/Images/Normal/0084.JPG,normal,
+Camera2/Data/Images/Normal/0085.JPG,normal,
+Camera2/Data/Images/Normal/0086.JPG,normal,
+Camera2/Data/Images/Normal/0087.JPG,normal,
+Camera2/Data/Images/Normal/0088.JPG,normal,
+Camera2/Data/Images/Normal/0089.JPG,normal,
+Camera2/Data/Images/Normal/0090.JPG,normal,
+Camera2/Data/Images/Normal/0091.JPG,normal,
+Camera2/Data/Images/Normal/0092.JPG,normal,
+Camera2/Data/Images/Normal/0093.JPG,normal,
+Camera2/Data/Images/Normal/0094.JPG,normal,
+Camera2/Data/Images/Normal/0095.JPG,normal,
+Camera2/Data/Images/Normal/0096.JPG,normal,
+Camera2/Data/Images/Normal/0097.JPG,normal,
+Camera2/Data/Images/Normal/0098.JPG,normal,
+Camera2/Data/Images/Normal/0099.JPG,normal,
+Camera2/Data/Images/Normal/0100.JPG,normal,
+Camera2/Data/Images/Normal/0101.JPG,normal,
+Camera2/Data/Images/Normal/0102.JPG,normal,
+Camera2/Data/Images/Normal/0103.JPG,normal,
+Camera2/Data/Images/Normal/0104.JPG,normal,
+Camera2/Data/Images/Normal/0105.JPG,normal,
+Camera2/Data/Images/Normal/0106.JPG,normal,
+Camera2/Data/Images/Normal/0107.JPG,normal,
+Camera2/Data/Images/Normal/0108.JPG,normal,
+Camera2/Data/Images/Normal/0109.JPG,normal,
+Camera2/Data/Images/Normal/0110.JPG,normal,
+Camera2/Data/Images/Normal/0111.JPG,normal,
+Camera2/Data/Images/Normal/0112.JPG,normal,
+Camera2/Data/Images/Normal/0113.JPG,normal,
+Camera2/Data/Images/Normal/0114.JPG,normal,
+Camera2/Data/Images/Normal/0115.JPG,normal,
+Camera2/Data/Images/Normal/0116.JPG,normal,
+Camera2/Data/Images/Normal/0117.JPG,normal,
+Camera2/Data/Images/Normal/0118.JPG,normal,
+Camera2/Data/Images/Normal/0119.JPG,normal,
+Camera2/Data/Images/Normal/0120.JPG,normal,
+Camera2/Data/Images/Normal/0121.JPG,normal,
+Camera2/Data/Images/Normal/0122.JPG,normal,
+Camera2/Data/Images/Normal/0123.JPG,normal,
+Camera2/Data/Images/Normal/0124.JPG,normal,
+Camera2/Data/Images/Normal/0125.JPG,normal,
+Camera2/Data/Images/Normal/0126.JPG,normal,
+Camera2/Data/Images/Normal/0127.JPG,normal,
+Camera2/Data/Images/Normal/0128.JPG,normal,
+Camera2/Data/Images/Normal/0129.JPG,normal,
+Camera2/Data/Images/Normal/0130.JPG,normal,
+Camera2/Data/Images/Normal/0131.JPG,normal,
+Camera2/Data/Images/Normal/0132.JPG,normal,
+Camera2/Data/Images/Normal/0133.JPG,normal,
+Camera2/Data/Images/Normal/0134.JPG,normal,
+Camera2/Data/Images/Normal/0135.JPG,normal,
+Camera2/Data/Images/Normal/0136.JPG,normal,
+Camera2/Data/Images/Normal/0137.JPG,normal,
+Camera2/Data/Images/Anomaly/190.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/190.png
+Camera2/Data/Images/Anomaly/191.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/191.png
+Camera2/Data/Images/Anomaly/192.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/192.png
+Camera2/Data/Images/Anomaly/193.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/193.png
+Camera2/Data/Images/Anomaly/194.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/194.png
+Camera2/Data/Images/Anomaly/195.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/195.png
+Camera2/Data/Images/Anomaly/196.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/196.png
+Camera2/Data/Images/Anomaly/197.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/197.png
+Camera2/Data/Images/Anomaly/198.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/198.png
+Camera2/Data/Images/Anomaly/199.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/199.png
+Camera2/Data/Images/Anomaly/200.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/200.png
+Camera2/Data/Images/Anomaly/201.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/201.png
+Camera2/Data/Images/Anomaly/202.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/202.png
+Camera2/Data/Images/Anomaly/203.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/203.png
+Camera2/Data/Images/Anomaly/204.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/204.png
+Camera2/Data/Images/Anomaly/205.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/205.png
+Camera2/Data/Images/Anomaly/206.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/206.png
+Camera2/Data/Images/Anomaly/207.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/207.png
+Camera2/Data/Images/Anomaly/208.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/208.png
+Camera2/Data/Images/Anomaly/209.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/209.png
+Camera2/Data/Images/Anomaly/210.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/210.png
+Camera2/Data/Images/Anomaly/211.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/211.png
+Camera2/Data/Images/Anomaly/212.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/212.png
+Camera2/Data/Images/Anomaly/213.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/213.png
+Camera2/Data/Images/Anomaly/214.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/214.png
+Camera2/Data/Images/Anomaly/215.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/215.png
+Camera2/Data/Images/Anomaly/216.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/216.png
+Camera2/Data/Images/Anomaly/217.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/217.png
+Camera2/Data/Images/Anomaly/218.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/218.png
+Camera2/Data/Images/Anomaly/219.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/219.png
+Camera2/Data/Images/Anomaly/220.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/220.png
+Camera2/Data/Images/Anomaly/221.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/221.png
+Camera2/Data/Images/Anomaly/222.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/222.png
+Camera2/Data/Images/Anomaly/223.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/223.png
+Camera2/Data/Images/Anomaly/224.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/224.png
+Camera2/Data/Images/Anomaly/225.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/225.png
+Camera2/Data/Images/Anomaly/226.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/226.png
+Camera2/Data/Images/Anomaly/227.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/227.png
+Camera2/Data/Images/Anomaly/228.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/228.png
+Camera2/Data/Images/Anomaly/229.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/229.png
+Camera2/Data/Images/Anomaly/230.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/230.png
+Camera2/Data/Images/Anomaly/231.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/231.png
+Camera2/Data/Images/Anomaly/232.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/232.png
+Camera2/Data/Images/Anomaly/233.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/233.png
+Camera2/Data/Images/Anomaly/234.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/234.png
+Camera2/Data/Images/Anomaly/235.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/235.png
+Camera2/Data/Images/Anomaly/236.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/236.png
+Camera2/Data/Images/Anomaly/237.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/237.png
+Camera2/Data/Images/Anomaly/238.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/238.png
+Camera2/Data/Images/Anomaly/239.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/239.png
+Camera2/Data/Images/Anomaly/240.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/240.png
+Camera2/Data/Images/Anomaly/241.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/241.png
+Camera2/Data/Images/Anomaly/242.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/242.png
+Camera2/Data/Images/Anomaly/243.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/243.png
+Camera2/Data/Images/Anomaly/244.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/244.png
+Camera2/Data/Images/Anomaly/245.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/245.png
+Camera2/Data/Images/Anomaly/246.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/246.png
+Camera2/Data/Images/Anomaly/247.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/247.png
+Camera2/Data/Images/Anomaly/248.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/248.png
+Camera2/Data/Images/Anomaly/249.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/249.png
+Camera2/Data/Images/Anomaly/250.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/250.png
+Camera2/Data/Images/Anomaly/251.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/251.png
+Camera2/Data/Images/Anomaly/252.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/252.png
+Camera2/Data/Images/Anomaly/253.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/253.png
+Camera2/Data/Images/Anomaly/254.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/254.png
+Camera2/Data/Images/Anomaly/255.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/255.png
+Camera2/Data/Images/Anomaly/256.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/256.png
+Camera2/Data/Images/Anomaly/257.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/257.png
+Camera2/Data/Images/Anomaly/258.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/258.png
+Camera2/Data/Images/Anomaly/259.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/259.png
+Camera2/Data/Images/Anomaly/260.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/260.png
+Camera2/Data/Images/Anomaly/261.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/261.png
+Camera2/Data/Images/Anomaly/262.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/262.png
+Camera2/Data/Images/Anomaly/263.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/263.png
+Camera2/Data/Images/Anomaly/264.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/264.png
+Camera2/Data/Images/Anomaly/265.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/265.png
+Camera2/Data/Images/Anomaly/266.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/266.png
+Camera2/Data/Images/Anomaly/267.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/267.png
+Camera2/Data/Images/Anomaly/268.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/268.png
+Camera2/Data/Images/Anomaly/269.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/269.png
+Camera2/Data/Images/Anomaly/270.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/270.png
+Camera2/Data/Images/Anomaly/271.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/271.png
+Camera2/Data/Images/Anomaly/272.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/272.png
+Camera2/Data/Images/Anomaly/273.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/273.png
+Camera2/Data/Images/Anomaly/274.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/274.png
+Camera2/Data/Images/Anomaly/275.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/275.png
+Camera2/Data/Images/Anomaly/276.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/276.png
+Camera2/Data/Images/Anomaly/277.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/277.png
+Camera2/Data/Images/Anomaly/278.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/278.png
+Camera2/Data/Images/Anomaly/279.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/279.png
+Camera2/Data/Images/Anomaly/280.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/280.png
+Camera2/Data/Images/Anomaly/281.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/281.png
+Camera2/Data/Images/Anomaly/282.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/282.png
+Camera2/Data/Images/Anomaly/283.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/283.png
+Camera2/Data/Images/Anomaly/284.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/284.png
+Camera2/Data/Images/Anomaly/285.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/285.png
+Camera2/Data/Images/Anomaly/286.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/286.png
+Camera2/Data/Images/Anomaly/287.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/287.png
+Camera2/Data/Images/Anomaly/288.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/288.png
+Camera2/Data/Images/Anomaly/289.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/289.png
+Camera2/Data/Images/Anomaly/290.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/290.png
+Camera2/Data/Images/Anomaly/291.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/291.png
+Camera2/Data/Images/Anomaly/292.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/292.png
+Camera2/Data/Images/Anomaly/293.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/293.png
+Camera2/Data/Images/Anomaly/294.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/294.png
+Camera2/Data/Images/Anomaly/295.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/295.png
+Camera2/Data/Images/Anomaly/296.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/296.png
+Camera2/Data/Images/Anomaly/297.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/297.png
+Camera2/Data/Images/Anomaly/298.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/298.png
+Camera2/Data/Images/Anomaly/299.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/299.png
+Camera2/Data/Images/Anomaly/300.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/300.png
+Camera2/Data/Images/Anomaly/301.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/301.png
+Camera2/Data/Images/Anomaly/302.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/302.png
+Camera2/Data/Images/Anomaly/303.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/303.png
+Camera2/Data/Images/Anomaly/304.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/304.png
+Camera2/Data/Images/Anomaly/305.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/305.png
+Camera2/Data/Images/Anomaly/306.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/306.png
+Camera2/Data/Images/Anomaly/307.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/307.png
+Camera2/Data/Images/Anomaly/308.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/308.png
+Camera2/Data/Images/Anomaly/309.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/309.png
+Camera2/Data/Images/Anomaly/310.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/310.png
+Camera2/Data/Images/Anomaly/311.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/311.png
+Camera2/Data/Images/Anomaly/312.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/312.png
+Camera2/Data/Images/Anomaly/313.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/313.png
+Camera2/Data/Images/Anomaly/314.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/314.png
+Camera2/Data/Images/Anomaly/315.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/315.png
+Camera2/Data/Images/Anomaly/316.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/316.png
+Camera2/Data/Images/Anomaly/317.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/317.png
+Camera2/Data/Images/Anomaly/318.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/318.png
+Camera2/Data/Images/Anomaly/319.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/319.png
+Camera2/Data/Images/Anomaly/320.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/320.png
+Camera2/Data/Images/Anomaly/321.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/321.png
+Camera2/Data/Images/Anomaly/322.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/322.png
+Camera2/Data/Images/Anomaly/323.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/323.png
+Camera2/Data/Images/Anomaly/324.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/324.png
+Camera2/Data/Images/Anomaly/325.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/325.png
+Camera2/Data/Images/Anomaly/326.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/326.png
+Camera2/Data/Images/Anomaly/327.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/327.png
+Camera2/Data/Images/Anomaly/328.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/328.png
+Camera2/Data/Images/Anomaly/329.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/329.png
+Camera2/Data/Images/Anomaly/330.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/330.png
+Camera2/Data/Images/Anomaly/331.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/331.png
+Camera2/Data/Images/Anomaly/332.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/332.png
+Camera2/Data/Images/Anomaly/333.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/333.png
+Camera2/Data/Images/Anomaly/334.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/334.png
+Camera2/Data/Images/Anomaly/335.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/335.png
+Camera2/Data/Images/Anomaly/336.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/336.png
+Camera2/Data/Images/Anomaly/337.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/337.png
+Camera2/Data/Images/Anomaly/338.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/338.png
+Camera2/Data/Images/Anomaly/339.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/339.png
+Camera2/Data/Images/Anomaly/340.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/340.png
+Camera2/Data/Images/Anomaly/341.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/341.png
+Camera2/Data/Images/Anomaly/342.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/342.png
+Camera2/Data/Images/Anomaly/343.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/343.png
+Camera2/Data/Images/Anomaly/344.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/344.png
+Camera2/Data/Images/Anomaly/345.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/345.png
+Camera2/Data/Images/Anomaly/346.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/346.png
+Camera2/Data/Images/Anomaly/347.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/347.png
+Camera2/Data/Images/Anomaly/348.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/348.png
+Camera2/Data/Images/Anomaly/349.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/349.png
+Camera2/Data/Images/Anomaly/350.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/350.png
+Camera2/Data/Images/Anomaly/351.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/351.png
+Camera2/Data/Images/Anomaly/352.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/352.png
+Camera2/Data/Images/Anomaly/353.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/353.png
+Camera2/Data/Images/Anomaly/354.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/354.png
+Camera2/Data/Images/Anomaly/355.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/355.png
+Camera2/Data/Images/Anomaly/356.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/356.png
+Camera2/Data/Images/Anomaly/357.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/357.png
+Camera2/Data/Images/Anomaly/358.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/358.png
+Camera2/Data/Images/Anomaly/359.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/359.png
+Camera2/Data/Images/Anomaly/360.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/360.png
+Camera2/Data/Images/Anomaly/361.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/361.png
+Camera2/Data/Images/Anomaly/362.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/362.png
+Camera2/Data/Images/Anomaly/363.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/363.png
+Camera2/Data/Images/Anomaly/364.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/364.png
+Camera2/Data/Images/Anomaly/365.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/365.png
+Camera2/Data/Images/Anomaly/366.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/366.png
+Camera2/Data/Images/Anomaly/367.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/367.png
+Camera2/Data/Images/Anomaly/368.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/368.png
+Camera2/Data/Images/Anomaly/369.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/369.png
+Camera2/Data/Images/Anomaly/370.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/370.png
+Camera2/Data/Images/Anomaly/371.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/371.png
+Camera2/Data/Images/Anomaly/372.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/372.png
+Camera2/Data/Images/Anomaly/373.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/373.png
+Camera2/Data/Images/Anomaly/374.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/374.png
+Camera2/Data/Images/Anomaly/375.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/375.png
+Camera2/Data/Images/Anomaly/376.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/376.png
+Camera2/Data/Images/Anomaly/377.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/377.png
+Camera2/Data/Images/Anomaly/378.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/378.png
+Camera2/Data/Images/Anomaly/379.JPG,incomplete welding,Camera2/Data/Masks/Anomaly/379.png
+Camera2/Data/Images/Normal/0138.JPG,normal,
+Camera2/Data/Images/Normal/0139.JPG,normal,
+Camera2/Data/Images/Normal/0140.JPG,normal,
+Camera2/Data/Images/Normal/0141.JPG,normal,
+Camera2/Data/Images/Normal/0142.JPG,normal,
+Camera2/Data/Images/Normal/0143.JPG,normal,
+Camera2/Data/Images/Normal/0144.JPG,normal,
+Camera2/Data/Images/Normal/0145.JPG,normal,
+Camera2/Data/Images/Normal/0146.JPG,normal,
+Camera2/Data/Images/Normal/0147.JPG,normal,
+Camera2/Data/Images/Normal/0148.JPG,normal,
+Camera2/Data/Images/Normal/0149.JPG,normal,
+Camera2/Data/Images/Normal/0150.JPG,normal,
+Camera2/Data/Images/Normal/0151.JPG,normal,
+Camera2/Data/Images/Normal/0152.JPG,normal,
+Camera2/Data/Images/Normal/0153.JPG,normal,
+Camera2/Data/Images/Normal/0154.JPG,normal,
+Camera2/Data/Images/Normal/0155.JPG,normal,
+Camera2/Data/Images/Normal/0156.JPG,normal,
+Camera2/Data/Images/Normal/0157.JPG,normal,
+Camera2/Data/Images/Normal/0158.JPG,normal,
+Camera2/Data/Images/Normal/0159.JPG,normal,
+Camera2/Data/Images/Normal/0160.JPG,normal,
+Camera2/Data/Images/Normal/0161.JPG,normal,
+Camera2/Data/Images/Normal/0162.JPG,normal,
+Camera2/Data/Images/Normal/0163.JPG,normal,
+Camera2/Data/Images/Normal/0164.JPG,normal,
+Camera2/Data/Images/Normal/0165.JPG,normal,
+Camera2/Data/Images/Normal/0166.JPG,normal,
+Camera2/Data/Images/Normal/0167.JPG,normal,
+Camera2/Data/Images/Normal/0168.JPG,normal,
+Camera2/Data/Images/Normal/0169.JPG,normal,
+Camera2/Data/Images/Normal/0170.JPG,normal,
+Camera2/Data/Images/Normal/0171.JPG,normal,
+Camera2/Data/Images/Normal/0172.JPG,normal,
+Camera2/Data/Images/Normal/0173.JPG,normal,
+Camera2/Data/Images/Normal/0174.JPG,normal,
+Camera2/Data/Images/Normal/0175.JPG,normal,
+Camera2/Data/Images/Normal/0176.JPG,normal,
+Camera2/Data/Images/Normal/0177.JPG,normal,
+Camera2/Data/Images/Normal/0178.JPG,normal,
+Camera2/Data/Images/Normal/0179.JPG,normal,
+Camera2/Data/Images/Normal/0180.JPG,normal,
+Camera2/Data/Images/Normal/0181.JPG,normal,
+Camera2/Data/Images/Normal/0182.JPG,normal,
+Camera2/Data/Images/Normal/0183.JPG,normal,
+Camera2/Data/Images/Normal/0184.JPG,normal,
+Camera2/Data/Images/Normal/0185.JPG,normal,
+Camera2/Data/Images/Normal/0186.JPG,normal,
+Camera2/Data/Images/Normal/0187.JPG,normal,
+Camera2/Data/Images/Normal/0188.JPG,normal,
+Camera2/Data/Images/Normal/0189.JPG,normal,
+Camera2/Data/Images/Normal/0190.JPG,normal,
+Camera2/Data/Images/Normal/0191.JPG,normal,
+Camera2/Data/Images/Normal/0192.JPG,normal,
+Camera2/Data/Images/Normal/0193.JPG,normal,
+Camera2/Data/Images/Normal/0194.JPG,normal,
+Camera2/Data/Images/Normal/0195.JPG,normal,
+Camera2/Data/Images/Normal/0196.JPG,normal,
+Camera2/Data/Images/Normal/0197.JPG,normal,
+Camera2/Data/Images/Normal/0198.JPG,normal,
+Camera2/Data/Images/Normal/0199.JPG,normal,
+Camera2/Data/Images/Normal/0200.JPG,normal,
+Camera2/Data/Images/Normal/0201.JPG,normal,
+Camera2/Data/Images/Normal/0202.JPG,normal,
+Camera2/Data/Images/Normal/0203.JPG,normal,
+Camera2/Data/Images/Normal/0204.JPG,normal,
+Camera2/Data/Images/Normal/0205.JPG,normal,
+Camera2/Data/Images/Normal/0206.JPG,normal,
+Camera2/Data/Images/Normal/0207.JPG,normal,
+Camera2/Data/Images/Normal/0208.JPG,normal,
+Camera2/Data/Images/Normal/0209.JPG,normal,
+Camera2/Data/Images/Normal/0210.JPG,normal,
+Camera2/Data/Images/Normal/0211.JPG,normal,
+Camera2/Data/Images/Normal/0212.JPG,normal,
+Camera2/Data/Images/Normal/0213.JPG,normal,
+Camera2/Data/Images/Normal/0214.JPG,normal,
+Camera2/Data/Images/Normal/0215.JPG,normal,
+Camera2/Data/Images/Normal/0216.JPG,normal,
+Camera2/Data/Images/Normal/0217.JPG,normal,
+Camera2/Data/Images/Normal/0218.JPG,normal,
+Camera2/Data/Images/Normal/0219.JPG,normal,
+Camera2/Data/Images/Normal/0220.JPG,normal,
+Camera2/Data/Images/Normal/0221.JPG,normal,
+Camera2/Data/Images/Normal/0222.JPG,normal,
+Camera2/Data/Images/Normal/0223.JPG,normal,
+Camera2/Data/Images/Normal/0224.JPG,normal,
+Camera2/Data/Images/Normal/0225.JPG,normal,
+Camera2/Data/Images/Normal/0226.JPG,normal,
+Camera2/Data/Images/Normal/0227.JPG,normal,
+Camera2/Data/Images/Normal/0228.JPG,normal,
+Camera2/Data/Images/Normal/0229.JPG,normal,
+Camera2/Data/Images/Normal/0230.JPG,normal,
+Camera2/Data/Images/Normal/0231.JPG,normal,
+Camera2/Data/Images/Normal/0232.JPG,normal,
+Camera2/Data/Images/Normal/0233.JPG,normal,
+Camera2/Data/Images/Normal/0234.JPG,normal,
+Camera2/Data/Images/Normal/0235.JPG,normal,
+Camera2/Data/Images/Normal/0236.JPG,normal,
+Camera2/Data/Images/Normal/0237.JPG,normal,
+Camera2/Data/Images/Normal/0238.JPG,normal,
+Camera2/Data/Images/Normal/0239.JPG,normal,
+Camera2/Data/Images/Normal/0240.JPG,normal,
+Camera2/Data/Images/Normal/0241.JPG,normal,
+Camera2/Data/Images/Normal/0242.JPG,normal,
+Camera2/Data/Images/Normal/0243.JPG,normal,
+Camera2/Data/Images/Normal/0244.JPG,normal,
+Camera2/Data/Images/Normal/0245.JPG,normal,
+Camera2/Data/Images/Normal/0246.JPG,normal,
+Camera2/Data/Images/Normal/0247.JPG,normal,
+Camera2/Data/Images/Normal/0248.JPG,normal,
+Camera2/Data/Images/Normal/0249.JPG,normal,
+Camera2/Data/Images/Normal/0250.JPG,normal,
+Camera2/Data/Images/Normal/0251.JPG,normal,
+Camera2/Data/Images/Normal/0252.JPG,normal,
+Camera2/Data/Images/Normal/0253.JPG,normal,
+Camera2/Data/Images/Normal/0254.JPG,normal,
+Camera2/Data/Images/Normal/0255.JPG,normal,
+Camera2/Data/Images/Normal/0256.JPG,normal,
+Camera2/Data/Images/Normal/0257.JPG,normal,
+Camera2/Data/Images/Normal/0258.JPG,normal,
+Camera2/Data/Images/Normal/0259.JPG,normal,
+Camera2/Data/Images/Normal/0260.JPG,normal,
+Camera2/Data/Images/Normal/0261.JPG,normal,
+Camera2/Data/Images/Normal/0262.JPG,normal,
+Camera2/Data/Images/Normal/0263.JPG,normal,
+Camera2/Data/Images/Normal/0264.JPG,normal,
+Camera2/Data/Images/Normal/0265.JPG,normal,
+Camera2/Data/Images/Normal/0266.JPG,normal,
+Camera2/Data/Images/Normal/0267.JPG,normal,
+Camera2/Data/Images/Normal/0268.JPG,normal,
+Camera2/Data/Images/Normal/0269.JPG,normal,
+Camera2/Data/Images/Normal/0270.JPG,normal,
+Camera2/Data/Images/Normal/0271.JPG,normal,
+Camera2/Data/Images/Normal/0272.JPG,normal,
+Camera2/Data/Images/Normal/0273.JPG,normal,
+Camera2/Data/Images/Normal/0274.JPG,normal,
+Camera2/Data/Images/Normal/0275.JPG,normal,
